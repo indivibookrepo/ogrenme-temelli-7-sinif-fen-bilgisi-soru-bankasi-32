@@ -1,0 +1,1 @@
+# ogrenme-temelli-7-sinif-fen-bilgisi-soru-bankasi-32
